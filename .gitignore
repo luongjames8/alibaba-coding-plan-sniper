@@ -1,0 +1,27 @@
+# Local secrets and personal data — NEVER commit
+.env
+profile/
+captured.json
+logs/
+orphans.txt
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Playwright artifacts
+playwright-report/
+test-results/
+.playwright-mcp/
