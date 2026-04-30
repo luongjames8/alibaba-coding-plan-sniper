@@ -187,7 +187,8 @@ are gitignored by default.
 - **This violates Alibaba Cloud's Terms of Service**. Automated purchasing
   is explicitly prohibited. Account suspension is a real risk. Use an account
   you're willing to lose.
-- **No refunds on the Coding Plan**. If the bot wins, you own the plan. Cancel
+- **Check Pending Orders**. After the bot fires, its likely that you have a pending
+  order and can submit for payment on the pending order page. Cancel
   any orphan orders within the Alibaba Cloud unpaid-order expiry window.
 - **The author is not responsible** for charges, account loss, banned
   payment methods, or any other consequence of running this bot.
@@ -198,12 +199,3 @@ are gitignored by default.
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
-## Contributing
-
-PRs welcome, especially for:
-- Auto-renewal plan body shape (the actual fields that flip when the
-  Auto-renewal tab is clicked)
-- Singapore/HK VPS deployment guide
-- Pre-flighted H2 stream support
-- Better captcha solving integration (currently manual)
